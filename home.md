@@ -5,7 +5,7 @@ layout: default
 ## 🌱 Research Interest
 
 * **Multimedia & Computer Vision:** 
-  + <font size="3">Image/Video Understanding, Multimodal Foundation Models </font>
+  + <font size="3">Multimodal Foundation Models, Multimodal Agent, World Model/Embodied AI </font>
 * **Pattern Recognition & Machine Learning:** 
   + <font size="3">Deep Learning, Domain Adaptation, Few-shot/Zero-shot Learning</font>
 
