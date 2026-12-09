@@ -8,6 +8,16 @@ layout: default
 **2026**
 ---
 
+📜 Shule Lu, Hainan Zhang, Yujing Wang, Qianchi Zhang, **Xiaoshan Yang**, Hongwei Zheng, Yongxin Tong, Zhiming Zheng: Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models, **AAAI**, 2027
+
+📜 Xianbin Yang, Shan Zhang, Yifan Xu, Yaguang Song, **Xiaoshan Yang**, Changsheng Xu: Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning, **AAAI**, 2027
+
+📜 Zibo Shao, Baochen Xiong, Chengdong Xu, Linhui Xiao, Kaichen Li, Haoran Gong, Yan Li, Yaguang Song, **Xiaoshan Yang**: AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models, **AAAI**, 2027
+
+📜 Kaichen Li, Zhilin Zhu, Jianhao Huang, Zhengqin Lai, Baochen Xiong, Zibo Shao, Yaguang Song, Linhui Xiao, **Xiaoshan Yang**, Changsheng Xu: A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training, **AAAI**, 2027
+
+📜 Baochen Xiong, Di Yang, **Xiaoshan Yang**, Yifan Xu, Zhang Qimeng, Haifeng Chen, Changsheng Xu: Dual-Subspace Orthogonal Unlearning in Federated Multimodal Large Models, **AAAI**, 2027
+
 📑 Zibo Shao, Baochen Xiong, **Xiaoshan Yang**, Yaguang Song, Qimeng Zhang, Haifeng Chen, and Changsheng Xu: ***PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging***, IEEE Transactions on Multimedia (**TMM**), 2026
 
 📑 Kaichen Li, **Xiaoshan Yang**, Yaguang Song, Baochen Xiong, Yaowei Wang, and Changsheng Xu: ***Task Interference Mitigation via Conffdence-Stratiffed Classiffer Calibration for Prompt-based Continual Learning***, IEEE Transactions on Image Processing (**TIP**), 2026
@@ -18,7 +28,7 @@ layout: default
 
 📑 Yuyang Wanyan, **Xiaoshan Yang**, Weiming Dong, Changsheng Xu: ***Modality-Collaborative Low-Rank Decomposers for Few-Shot Video Domain Adaptation***, IEEE Transactions on Multimedia (**TMM**), 2026
 
-📑 Han Jiang, **Xiaoshan Yang**, Hongtao Xie, Chaoxu Mu, Yongdong Zhang, and Changsheng Xu, ***Active Concept-Collaborative Online Test-Time Adaptation for Compositional Zero-Shot Learning***, IEEE Transactions on Multimedia (**TMM**), 2026
+📑 Han Jiang, **Xiaoshan Yang**, Hongtao Xie, Chaoxu Mu, Yongdong Zhang, and Changsheng Xu: ***Active Concept-Collaborative Online Test-Time Adaptation for Compositional Zero-Shot Learning***, IEEE Transactions on Multimedia (**TMM**), 2026
 
 📑 Fang Peng, **Xiaoshan Yang**, Yaowei Wang, Changsheng Xu: ***Group-Relative Visual Discrimination Enhancement for Unlocking Intrinsic Capability of MLLMs***, IEEE Transactions on Circuits and Systems for Video Technology (**TCSVT**), 2026
 
