@@ -8,15 +8,15 @@ layout: default
 **2026**
 ---
 
-📜 Shule Lu, Hainan Zhang, Yujing Wang, Qianchi Zhang, **Xiaoshan Yang**, Hongwei Zheng, Yongxin Tong, Zhiming Zheng: Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models, **AAAI**, 2027
+📜 Shule Lu, Hainan Zhang, Yujing Wang, Qianchi Zhang, **Xiaoshan Yang**, Hongwei Zheng, Yongxin Tong, Zhiming Zheng: ***Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models***, **AAAI**, 2027
 
-📜 Xianbin Yang, Shan Zhang, Yifan Xu, Yaguang Song, **Xiaoshan Yang**, Changsheng Xu: Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning, **AAAI**, 2027
+📜 Xianbin Yang, Shan Zhang, Yifan Xu, Yaguang Song, **Xiaoshan Yang**, Changsheng Xu: ***Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning***, **AAAI**, 2027
 
-📜 Zibo Shao, Baochen Xiong, Chengdong Xu, Linhui Xiao, Kaichen Li, Haoran Gong, Yan Li, Yaguang Song, **Xiaoshan Yang**: AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models, **AAAI**, 2027
+📜 Zibo Shao, Baochen Xiong, Chengdong Xu, Linhui Xiao, Kaichen Li, Haoran Gong, Yan Li, Yaguang Song, **Xiaoshan Yang**: ***AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models***, **AAAI**, 2027
 
-📜 Kaichen Li, Zhilin Zhu, Jianhao Huang, Zhengqin Lai, Baochen Xiong, Zibo Shao, Yaguang Song, Linhui Xiao, **Xiaoshan Yang**, Changsheng Xu: A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training, **AAAI**, 2027
+📜 Kaichen Li, Zhilin Zhu, Jianhao Huang, Zhengqin Lai, Baochen Xiong, Zibo Shao, Yaguang Song, Linhui Xiao, **Xiaoshan Yang**, Changsheng Xu: ***A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training***, **AAAI**, 2027
 
-📜 Baochen Xiong, Di Yang, **Xiaoshan Yang**, Yifan Xu, Zhang Qimeng, Haifeng Chen, Changsheng Xu: Dual-Subspace Orthogonal Unlearning in Federated Multimodal Large Models, **AAAI**, 2027
+📜 Baochen Xiong, Di Yang, **Xiaoshan Yang**, Yifan Xu, Zhang Qimeng, Haifeng Chen, Changsheng Xu: ***Dual-Subspace Orthogonal Unlearning in Federated Multimodal Large Models***, **AAAI**, 2027
 
 📑 Zibo Shao, Baochen Xiong, **Xiaoshan Yang**, Yaguang Song, Qimeng Zhang, Haifeng Chen, and Changsheng Xu: ***PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging***, IEEE Transactions on Multimedia (**TMM**), 2026
 
