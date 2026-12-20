@@ -34,7 +34,6 @@ Year | Award | Category
 
 
 ## 💡 Service
-
-* ACM Multimedia 2018/2019/2020/2021 TPC member
-* MM Asia 2019 Area Chair, ICPR 2020 Area Chair
-* Journal/Conference Reviewer: IEEE TMM, IEEE TCSVT, PR, ACM TIST, ACM TOMM, Neurocomputing, MTAP and CVPR, ICCV, ACM MM
+* ICML/ICLR/MM/AAAI/IJCAI Area Chair or Senior PC
+* TIP Associate Editor
+* Reviewer for TPAMI/TNNLS/TMM/TIP/TCSVT/IJCV/PR/TIST/TOMM/CVPR/ICCV/NeurIPS/ICLR/MM
